@@ -1,7 +1,11 @@
 import matplotlib.pyplot as plt
 import numpy as np
 import os
-
+ """
+    Lee un archivo de registro sísmico (formato: N, dt, luego N pares NS EO)
+    y genera una gráfica con dos subplots. La guarda como PNG en la misma
+    carpeta del archivo de entrada.
+    """
 def GraficarRegistro(arch, mostrar=False):
     """
     Lee un archivo de registro sísmico (formato: N, dt, luego N pares NS EO)
